@@ -1,0 +1,17 @@
+{
+  "name": "dynamic-controls-selenium",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/*.test.js --timeout 60000"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "mocha": "^10.0.0"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.0.0"
+  }
+}
