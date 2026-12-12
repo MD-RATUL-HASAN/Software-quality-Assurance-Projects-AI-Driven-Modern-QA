@@ -1,0 +1,1 @@
+Added helpful Git notes to README.md on the feature-update branch.
